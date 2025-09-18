@@ -33,7 +33,7 @@ form.addEventListener('submit', ev => {
           });
         }
         createGallery(value);
-      })
+      }) 
       .catch(error =>
         iziToast.error({
           title: error.message,
